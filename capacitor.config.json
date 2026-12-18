@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.ludoarena",
+  "appName": "Ludo Arena",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

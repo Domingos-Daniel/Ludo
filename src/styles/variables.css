@@ -1,0 +1,78 @@
+:root {
+  /* Exotic Realms: Cosmic Sapphire, Carved Antique Gold & Astral Amethyst */
+  --bg-primary: #07101f;
+  --bg-secondary: #0d1b32;
+  --bg-wood-dark: #0e192d;
+  --bg-wood-mid: #162844;
+  --bg-wood-light: #21395f;
+
+  /* Carved Sapphire-Slate Glass & Stone Surfaces */
+  --surface: rgba(13, 25, 45, 0.92);
+  --surface-elevated: rgba(22, 39, 68, 0.95);
+  --surface-ivory: #f8f1df;
+  --surface-ivory-deep: #dfd2b5;
+  --surface-border: rgba(212, 175, 55, 0.45);
+  --surface-border-active: rgba(252, 224, 128, 0.92);
+
+  /* Typography Contrast Tokens */
+  --ivory: #fbf6e8;
+  --text-primary: #f8f2e2;
+  --text-secondary: #cbd5e1;
+  --text-muted: #8fa3bf;
+  --ink-dark: #140f08;
+  --ink-muted: #4b3d2b;
+
+  /* Radiant Antique Gold & Astral Amethyst Accents */
+  --accent: #eab308;
+  --accent-bright: #fde68a;
+  --accent-hover: #ca8a04;
+  --accent-glow: rgba(234, 179, 8, 0.36);
+  --astral-purple: #a855f7;
+  --astral-glow: rgba(168, 85, 247, 0.38);
+
+  /* Elemental Team Colors */
+  --red-player: #e11d48;
+  --red-player-glow: rgba(225, 29, 72, 0.42);
+  --green-player: #16a34a;
+  --green-player-glow: rgba(22, 163, 74, 0.42);
+  --yellow-player: #f59e0b;
+  --yellow-player-glow: rgba(245, 158, 11, 0.42);
+  --blue-player: #2563eb;
+  --blue-player-glow: rgba(37, 99, 235, 0.42);
+
+  /* UI Radius Scale */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(3, 8, 20, 0.45);
+  --shadow-md: 0 12px 30px rgba(3, 8, 20, 0.6);
+  --shadow-lg: 0 24px 56px rgba(2, 6, 16, 0.78);
+
+  /* Z-Index Hierarchy */
+  --z-canvas: 10;
+  --z-hud: 20;
+  --z-overlay: 30;
+  --z-modal: 50;
+  --z-toast: 100;
+  --z-debug: 900;
+
+  /* Safe Area Insets */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Typography */
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
